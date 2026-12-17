@@ -10,6 +10,10 @@ period
 PARSE_DATE("%Y-%m", CONCAT(year, "-", month))
 ```
 
+```bash
+PARSE_DATE("%B %Y", CONCAT(Month, " ", Year))
+```
+
 Date Month Start
 
 ```bash
